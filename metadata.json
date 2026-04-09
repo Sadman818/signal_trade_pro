@@ -1,0 +1,5 @@
+{
+  "name": "SignalPro AI",
+  "description": "AI-powered trading signal agent for Forex and Crypto. Analyze charts, validate setups, and generate Telegram-ready signals.",
+  "requestFramePermissions": []
+}
